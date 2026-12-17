@@ -308,3 +308,11 @@ footer span {
     transition-duration: .01ms !important;
   }
 }
+
+
+.creator-credit {
+  margin-left: 5px;
+  color: var(--navy);
+  font-weight: 1000;
+  letter-spacing: .02em;
+}
